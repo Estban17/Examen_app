@@ -1,0 +1,26 @@
+# Archivos build
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Archivos de Gradle
+.gradle/
+build/
+
+# Archivos locales
+.local/
+.cxx/
+
+# Archivos de IDE
+*.iml
+.idea/
+.DS_Store
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos de clave (NO subir tus keystores)
+*.jks
+*.keystore
